@@ -200,6 +200,15 @@ const ProgramSection = ({ program, siteConfig }) => {
   );
 };
 
+// Helper function for section emojis
+const getEmojiForSection = (title) => {
+  if (title.includes('Tecnologic')) return '💻';
+  if (title.includes('Sostenibil')) return '🌱';
+  if (title.includes('Sport')) return '⚽';
+  if (title.includes('Partecipazione')) return '🤝';
+  return '✨';
+};
+
 // Contest Section Component  
 const ContestSection = ({ siteConfig }) => {
   const [contestEntries, setContestEntries] = useState([]);
