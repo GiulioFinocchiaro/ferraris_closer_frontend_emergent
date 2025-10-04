@@ -440,8 +440,12 @@ const ContestSection = ({ siteConfig }) => {
                   <span className="text-lg font-bold animate-wiggle">❤️ {entry.votes} voti</span>
                   <button 
                     onClick={() => voteEntry(entry.id)}
-                    className="px-6 py-2 rounded-full text-white font-medium transform hover:scale-110 transition-all duration-300 hover-heartbeat animate-glow hover:rotate-12"
-                    style={{ backgroundColor: siteConfig?.secondary_color || '#0EA5E9' }}>
+                    className="px-6 py-2 rounded-full font-medium transform hover:scale-110 transition-all duration-300 hover-heartbeat animate-glow hover:rotate-12 border-2"
+                    style={{ 
+                      backgroundColor: siteConfig?.secondary_color || '#FCD34D',
+                      borderColor: siteConfig?.primary_color || '#3B82F6',
+                      color: '#1F2937'
+                    }}>
                     Vota ❤️✨
                   </button>
                 </div>
