@@ -508,7 +508,16 @@ const ReportsSection = ({ siteConfig }) => {
 
         {/* Report Form */}
         {showReportForm && (
-          <div className="max-w-2xl mx-auto bg-white rounded-2xl shadow-lg p-8">
+          <div className="max-w-2xl mx-auto bg-white rounded-2xl shadow-lg p-8 animate-bounce-in border-4 border-dashed hover-glow" 
+               style={{ borderColor: siteConfig?.primary_color || '#3B82F6' }}>
+            <div className="text-center mb-6">
+              <h3 className="text-2xl font-bold animate-wiggle" style={{ color: siteConfig?.primary_color || '#3B82F6' }}>
+                🚨 Segnala un Problema
+              </h3>
+              <p className="text-gray-600 mt-2 animate-fade-in-up">
+                La tua segnalazione ci aiuta a migliorare la scuola! 🏫✨
+              </p>
+            </div>
             <form onSubmit={submitReport} className="space-y-6">
               <div>
                 <label className="block text-sm font-medium text-gray-700 mb-2">Titolo del Problema</label>
