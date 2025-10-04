@@ -84,34 +84,34 @@ const HeroSection = ({ siteConfig }) => {
       </div>
 
       <div className="container mx-auto px-4 text-center">
-        <div className="animate-fade-in-up">
-          <h1 className="text-5xl md:text-7xl font-bold mb-6 bg-gradient-to-r bg-clip-text text-transparent animate-pulse"
+        <div className="animate-bounce-in">
+          <h1 className="text-5xl md:text-7xl font-bold mb-6 bg-gradient-to-r bg-clip-text text-transparent animate-rainbow hover-glow"
               style={{ 
                 backgroundImage: `linear-gradient(135deg, ${siteConfig?.primary_color || '#3B82F6'}, ${siteConfig?.secondary_color || '#0EA5E9'})` 
               }}>
             FERRARIS CLOSER
           </h1>
-          <p className="text-xl md:text-2xl text-gray-600 mb-8 animate-fade-in-up animation-delay-500">
+          <p className="text-xl md:text-2xl text-gray-600 mb-8 animate-fade-in-up animation-delay-500 animate-float">
             {siteConfig?.site_subtitle || 'La nostra lista per un futuro migliore'}
           </p>
-          <p className="text-lg md:text-xl text-gray-700 max-w-3xl mx-auto mb-12 animate-fade-in-up animation-delay-1000">
+          <p className="text-lg md:text-xl text-gray-700 max-w-3xl mx-auto mb-12 animate-slide-in-left animation-delay-800">
             Siamo una lista elettorale composta da studenti motivati e appassionati, 
             pronti a portare innovazione, sostenibilità e partecipazione attiva nella nostra scuola. 
-            Insieme possiamo costruire un futuro migliore per tutti gli studenti del Ferraris.
+            Insieme possiamo costruire un futuro migliore per tutti gli studenti del Ferraris. ✨
           </p>
-          <div className="flex flex-col sm:flex-row gap-4 justify-center animate-fade-in-up animation-delay-1500">
+          <div className="flex flex-col sm:flex-row gap-4 justify-center animate-bounce-in animation-delay-1200">
             <a href="#candidati" 
-               className="px-8 py-4 rounded-full text-white font-semibold transform hover:scale-105 transition-all duration-300 shadow-lg hover:shadow-xl"
+               className="px-8 py-4 rounded-full text-white font-semibold transform hover:scale-110 transition-all duration-300 shadow-lg hover:shadow-2xl hover-heartbeat animate-glow"
                style={{ backgroundColor: siteConfig?.primary_color || '#3B82F6' }}>
-              Conosci i Candidati
+              🎓 Conosci i Candidati
             </a>
             <a href="#programma" 
-               className="px-8 py-4 border-2 rounded-full font-semibold transform hover:scale-105 transition-all duration-300 hover:shadow-lg"
+               className="px-8 py-4 border-2 rounded-full font-semibold transform hover:scale-110 transition-all duration-300 hover:shadow-2xl hover-wiggle"
                style={{ 
                  borderColor: siteConfig?.primary_color || '#3B82F6',
                  color: siteConfig?.primary_color || '#3B82F6'
                }}>
-              Il Nostro Programma
+              📋 Il Nostro Programma
             </a>
           </div>
         </div>
