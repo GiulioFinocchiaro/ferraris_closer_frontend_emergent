@@ -666,8 +666,12 @@ const Footer = ({ siteConfig }) => {
             style={{ backgroundColor: siteConfig?.primary_color || '#3B82F6' }}>
       <div className="container mx-auto px-4 text-center">
         <div className="flex items-center justify-center space-x-3 mb-6 animate-bounce-in">
-          <div className="w-12 h-12 rounded-full bg-white flex items-center justify-center text-xl font-bold animate-float hover-wiggle"
-               style={{ color: siteConfig?.primary_color || '#3B82F6' }}>
+          <div className="w-12 h-12 rounded-full flex items-center justify-center text-xl font-bold animate-float hover-wiggle border-2"
+               style={{ 
+                 backgroundColor: siteConfig?.secondary_color || '#FCD34D',
+                 color: siteConfig?.primary_color || '#3B82F6',
+                 borderColor: 'white'
+               }}>
             FC
           </div>
           <div className="text-left">
@@ -675,8 +679,18 @@ const Footer = ({ siteConfig }) => {
             <p className="text-sm opacity-90 animate-fade-in-up animation-delay-300">Lista Elettorale Studentesca ⭐</p>
           </div>
         </div>
-        <p className="text-lg mb-4 animate-fade-in-up animation-delay-500">Insieme per un futuro migliore 🚀✨</p>
-        <p className="opacity-75 animate-fade-in-up animation-delay-800">© 2024 Ferraris Closer - Tutti i diritti riservati 💙</p>
+        <div className="mb-4">
+          <div className="flex justify-center space-x-2 mb-2">
+            <div className="w-8 h-2 rounded-full animate-wiggle"
+                 style={{ backgroundColor: siteConfig?.secondary_color || '#FCD34D' }}></div>
+            <div className="w-12 h-2 rounded-full animate-wiggle animation-delay-200" 
+                 style={{ backgroundColor: 'white' }}></div>
+            <div className="w-8 h-2 rounded-full animate-wiggle animation-delay-400"
+                 style={{ backgroundColor: siteConfig?.secondary_color || '#FCD34D' }}></div>
+          </div>
+          <p className="text-lg animate-fade-in-up animation-delay-500">Insieme per un futuro migliore 🚀✨</p>
+        </div>
+        <p className="opacity-75 animate-fade-in-up animation-delay-800">© 2024 Ferraris Closer - Tutti i diritti riservati 💛💙</p>
       </div>
     </footer>
   );
