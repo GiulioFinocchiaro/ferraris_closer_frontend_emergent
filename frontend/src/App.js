@@ -308,8 +308,13 @@ const ContestSection = ({ siteConfig }) => {
       <div className="container mx-auto px-4">
         <div className="text-center mb-16">
           <h2 className="text-4xl md:text-5xl font-bold mb-6"
-              style={{ color: siteConfig?.primary_color || '#3B82F6' }}>
-            Contest Grafiche Merch
+              style={{ 
+                background: `linear-gradient(45deg, ${siteConfig?.primary_color || '#3B82F6'}, ${siteConfig?.secondary_color || '#FCD34D'})`,
+                WebkitBackgroundClip: 'text',
+                WebkitTextFillColor: 'transparent',
+                backgroundClip: 'text'
+              }}>
+            🎨 Contest Grafiche Merch 🏆
           </h2>
           <p className="text-xl text-gray-600 max-w-2xl mx-auto mb-8 animate-fade-in-up animation-delay-300">
             🎨 Partecipa al contest per creare le grafiche del merchandise scolastico! <br/>
