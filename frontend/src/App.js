@@ -399,8 +399,13 @@ const ContestSection = ({ siteConfig }) => {
 
         {/* Contest Entries */}
         <div className="mb-8 text-center">
-          <h3 className="text-2xl font-bold mb-4 animate-wiggle" style={{ color: siteConfig?.primary_color || '#3B82F6' }}>
-            🏆 Grafiche in Competizione
+          <h3 className="text-2xl font-bold mb-4 animate-wiggle px-6 py-3 rounded-full inline-block border-2" 
+              style={{ 
+                color: siteConfig?.primary_color || '#3B82F6',
+                borderColor: siteConfig?.secondary_color || '#FCD34D',
+                backgroundColor: `${siteConfig?.secondary_color || '#FCD34D'}20`
+              }}>
+            🏆 Grafiche in Competizione 🏆
           </h3>
           <p className="text-gray-600 animate-fade-in-up">
             Clicca sui cuoricini per votare le tue grafiche preferite! Ogni voto conta! 💫
