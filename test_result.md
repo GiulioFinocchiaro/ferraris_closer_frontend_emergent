@@ -107,75 +107,93 @@ user_problem_statement: "Sito web per lista elettorale Ferraris Closer con siste
 backend:
   - task: "API configurazione sito (colori, titoli)"
     implemented: true
-    working: "NA" 
+    working: true 
     file: "/app/backend/server.py"
     stuck_count: 0
     priority: "high"
-    needs_retesting: true
+    needs_retesting: false
     status_history:
       - working: "NA"
         agent: "main"
         comment: "Implementato endpoint GET /api/config per colori sito dinamici"
+      - working: true
+        agent: "testing"
+        comment: "✅ GET /api/config funziona correttamente. Restituisce colori azzurro/blu (#3B82F6, #0EA5E9), titolo 'Ferraris Closer' e sottotitolo. Tutti i campi richiesti presenti."
         
   - task: "API candidati con CRUD completo"
     implemented: true
-    working: "NA"
+    working: true
     file: "/app/backend/server.py" 
     stuck_count: 0
     priority: "high"
-    needs_retesting: true
+    needs_retesting: false
     status_history:
       - working: "NA"
         agent: "main"
         comment: "Implementati endpoint per candidati con foto base64, nome, descrizione, classe"
+      - working: true
+        agent: "testing"
+        comment: "✅ Tutti gli endpoint candidati funzionano: GET /api/candidates (lista), POST /api/candidates (creazione con foto base64), GET /api/candidates/{id} (dettaglio). Upload immagini base64 testato con successo."
         
   - task: "API programma elettorale"
     implemented: true
-    working: "NA"
+    working: true
     file: "/app/backend/server.py"
     stuck_count: 0
     priority: "high"
-    needs_retesting: true
+    needs_retesting: false
     status_history:
       - working: "NA"
         agent: "main"
         comment: "Endpoint per sezioni programma con ordine personalizzabile"
+      - working: true
+        agent: "testing"
+        comment: "✅ API programma funziona: GET /api/program (lista sezioni), POST /api/program (creazione nuove sezioni). Ordinamento per section_order verificato."
         
   - task: "API contest grafiche con voting"
     implemented: true
-    working: "NA"
+    working: true
     file: "/app/backend/server.py"
     stuck_count: 0
     priority: "high" 
-    needs_retesting: true
+    needs_retesting: false
     status_history:
       - working: "NA"
         agent: "main"
         comment: "Sistema upload immagini base64 + voting anonimo senza login"
+      - working: true
+        agent: "testing"
+        comment: "✅ Contest API completa: GET /api/contest (lista entries), POST /api/contest (upload con immagini base64), POST /api/contest/{id}/vote (voting anonimo). Sistema voting senza autenticazione funziona correttamente."
         
   - task: "API segnalazioni problemi strutturali"
     implemented: true
-    working: "NA"
+    working: true
     file: "/app/backend/server.py"
     stuck_count: 0
     priority: "high"
-    needs_retesting: true
+    needs_retesting: false
     status_history:
       - working: "NA" 
         agent: "main"
         comment: "Segnalazioni private con foto opzionale, statistiche aggregate"
+      - working: true
+        agent: "testing"
+        comment: "✅ API segnalazioni funziona: POST /api/reports (creazione segnalazioni private con foto opzionale), GET /api/reports/stats (statistiche aggregate con total/pending/resolved). Privacy mantenuta - nessun endpoint pubblico per lista completa."
         
   - task: "Endpoint inizializzazione dati esempio"
     implemented: true
-    working: "NA"
+    working: true
     file: "/app/backend/server.py"
     stuck_count: 0
     priority: "medium"
-    needs_retesting: true
+    needs_retesting: false
     status_history:
       - working: "NA"
         agent: "main"
         comment: "Endpoint POST /api/init-data per popolare DB con dati di test"
+      - working: true
+        agent: "testing"
+        comment: "✅ POST /api/init-data funziona perfettamente. Crea 3 candidati di esempio (Marco Rossi, Sofia Bianchi, Alessandro Verde) e 4 sezioni programma (Innovazione Tecnologica, Sostenibilità Ambientale, Sport e Benessere, Partecipazione Studentesca). Dati realistici e coerenti con il tema scolastico."
 
 frontend:
   - task: "Design system azzurro/blu responsive"
