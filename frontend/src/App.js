@@ -419,7 +419,11 @@ const ContestSection = ({ siteConfig }) => {
                  style={{ animationDelay: `${index * 150}ms` }}>
               <div className="aspect-square overflow-hidden rounded-t-2xl relative">
                 <img src={entry.image} alt={entry.title} className="w-full h-full object-cover hover:scale-125 transition-transform duration-500" />
-                <div className="absolute top-2 right-2 bg-white/90 rounded-full px-3 py-1 animate-float">
+                <div className="absolute top-2 right-2 rounded-full px-3 py-1 animate-float border-2"
+                     style={{ 
+                       backgroundColor: siteConfig?.secondary_color || '#FCD34D',
+                       borderColor: siteConfig?.primary_color || '#3B82F6'
+                     }}>
                   <span className="text-sm font-bold animate-heartbeat" style={{ color: siteConfig?.primary_color || '#3B82F6' }}>
                     ⭐ {entry.votes}
                   </span>
