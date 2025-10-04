@@ -140,13 +140,22 @@ const CandidatesSection = ({ candidates, siteConfig }) => {
     <section id="candidati" className="py-20 bg-gray-50">
       <div className="container mx-auto px-4">
         <div className="text-center mb-16">
-          <h2 className="text-4xl md:text-5xl font-bold mb-6" 
-              style={{ color: siteConfig?.primary_color || '#3B82F6' }}>
+          <h2 className="text-4xl md:text-5xl font-bold mb-6 relative" 
+              style={{ 
+                background: `linear-gradient(45deg, ${siteConfig?.primary_color || '#3B82F6'}, ${siteConfig?.secondary_color || '#FCD34D'})`,
+                WebkitBackgroundClip: 'text',
+                WebkitTextFillColor: 'transparent',
+                backgroundClip: 'text'
+              }}>
             I Nostri Candidati
           </h2>
           <p className="text-xl text-gray-600 max-w-2xl mx-auto">
             Conosci il team che si impegnerà per rappresentarti e migliorare la vita scolastica
           </p>
+          <div className="mt-4 flex justify-center">
+            <div className="w-20 h-1 rounded-full animate-wiggle"
+                 style={{ backgroundColor: siteConfig?.secondary_color || '#FCD34D' }}></div>
+          </div>
         </div>
 
         <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
