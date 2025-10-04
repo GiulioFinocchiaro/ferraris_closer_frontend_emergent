@@ -11,8 +11,10 @@ const Navigation = ({ siteConfig }) => {
   const [isMenuOpen, setIsMenuOpen] = useState(false);
 
   return (
-    <nav className="fixed top-0 w-full z-50 bg-white/90 backdrop-blur-md shadow-lg border-b-2 animate-slide-in-left" 
-         style={{ borderColor: siteConfig?.primary_color || '#3B82F6' }}>
+    <nav className="fixed top-0 w-full z-50 bg-white/90 backdrop-blur-md shadow-lg border-b-4 animate-slide-in-left" 
+         style={{ 
+           borderImage: `linear-gradient(90deg, ${siteConfig?.primary_color || '#3B82F6'}, ${siteConfig?.secondary_color || '#FCD34D'}, ${siteConfig?.primary_color || '#3B82F6'}) 1`
+         }}>
       <div className="container mx-auto px-4">
         <div className="flex justify-between items-center h-16">
           {/* Logo */}
