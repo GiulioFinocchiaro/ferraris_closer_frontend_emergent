@@ -537,19 +537,26 @@ const ReportsSection = ({ siteConfig }) => {
           
           {/* Stats */}
           <div className="grid grid-cols-1 md:grid-cols-3 gap-6 mb-12 max-w-3xl mx-auto">
-            <div className="bg-white rounded-xl shadow-lg p-6 animate-bounce-in hover-glow transform hover:scale-105 transition-all duration-300">
+            <div className="rounded-xl shadow-lg p-6 animate-bounce-in hover-glow transform hover:scale-105 transition-all duration-300 border-4"
+                 style={{ 
+                   backgroundColor: 'white',
+                   borderColor: siteConfig?.secondary_color || '#FCD34D'
+                 }}>
               <div className="text-3xl font-bold mb-2 animate-wiggle" style={{ color: siteConfig?.primary_color || '#3B82F6' }}>
                 📊 {reportStats.total || 0}
               </div>
               <div className="text-gray-600 hover:text-gray-800 transition-colors">Segnalazioni Totali</div>
             </div>
-            <div className="bg-white rounded-xl shadow-lg p-6 animate-bounce-in animation-delay-200 hover-glow transform hover:scale-105 transition-all duration-300">
-              <div className="text-3xl font-bold text-yellow-500 mb-2 animate-wiggle animation-delay-300">
+            <div className="rounded-xl shadow-lg p-6 animate-bounce-in animation-delay-200 hover-glow transform hover:scale-105 transition-all duration-300"
+                 style={{ backgroundColor: siteConfig?.secondary_color || '#FCD34D' }}>
+              <div className="text-3xl font-bold mb-2 animate-wiggle animation-delay-300" 
+                   style={{ color: siteConfig?.primary_color || '#3B82F6' }}>
                 ⏳ {reportStats.pending || 0}
               </div>
-              <div className="text-gray-600 hover:text-gray-800 transition-colors">In Esame</div>
+              <div className="text-gray-800 font-medium">In Esame</div>
             </div>
-            <div className="bg-white rounded-xl shadow-lg p-6 animate-bounce-in animation-delay-400 hover-glow transform hover:scale-105 transition-all duration-300">
+            <div className="bg-white rounded-xl shadow-lg p-6 animate-bounce-in animation-delay-400 hover-glow transform hover:scale-105 transition-all duration-300 border-4"
+                 style={{ borderColor: '#10B981' }}>
               <div className="text-3xl font-bold text-green-500 mb-2 animate-wiggle animation-delay-600">
                 ✅ {reportStats.resolved || 0}
               </div>
