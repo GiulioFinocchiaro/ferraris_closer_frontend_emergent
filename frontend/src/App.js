@@ -85,15 +85,21 @@ const HeroSection = ({ siteConfig }) => {
 
       <div className="container mx-auto px-4 text-center">
         <div className="animate-bounce-in">
-          <h1 className="text-5xl md:text-7xl font-bold mb-6 animate-rainbow hover-glow text-center"
+          <h1 className="text-5xl md:text-7xl font-bold mb-6 hover-glow text-center relative"
               style={{ 
-                background: `linear-gradient(135deg, ${siteConfig?.primary_color || '#3B82F6'}, ${siteConfig?.secondary_color || '#FCD34D'})`,
-                WebkitBackgroundClip: 'text',
-                WebkitTextFillColor: 'transparent',
-                backgroundClip: 'text',
-                textShadow: '0 0 30px rgba(59, 130, 246, 0.3)'
+                color: siteConfig?.primary_color || '#3B82F6'
               }}>
-            FERRARIS CLOSER
+            <span className="absolute inset-0 animate-rainbow"
+                  style={{
+                    background: `linear-gradient(135deg, ${siteConfig?.primary_color || '#3B82F6'}, ${siteConfig?.secondary_color || '#FCD34D'}, ${siteConfig?.primary_color || '#3B82F6'})`,
+                    WebkitBackgroundClip: 'text',
+                    WebkitTextFillColor: 'transparent',
+                    backgroundClip: 'text',
+                    backgroundSize: '300% 300%'
+                  }}>
+              FERRARIS CLOSER
+            </span>
+            <span className="relative z-10 opacity-0">FERRARIS CLOSER</span>
           </h1>
           <p className="text-xl md:text-2xl text-gray-600 mb-8 animate-fade-in-up animation-delay-500 animate-float">
             {siteConfig?.site_subtitle || 'La nostra lista per un futuro migliore'}
