@@ -198,7 +198,7 @@
 }
 
 .animate-rainbow {
-  background: linear-gradient(-45deg, #ee7752, #e73c7e, #23a6d5, #23d5ab);
+  background: linear-gradient(-45deg, #3B82F6, #FCD34D, #60A5FA, #FBBF24, #3B82F6);
   background-size: 400% 400%;
   animation: rainbow 4s ease infinite;
 }
