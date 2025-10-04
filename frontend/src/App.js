@@ -357,34 +357,58 @@ const ContestSection = ({ siteConfig }) => {
         )}
 
         {/* Contest Entries */}
+        <div className="mb-8 text-center">
+          <h3 className="text-2xl font-bold mb-4 animate-wiggle" style={{ color: siteConfig?.primary_color || '#3B82F6' }}>
+            🏆 Grafiche in Competizione
+          </h3>
+          <p className="text-gray-600 animate-fade-in-up">
+            Clicca sui cuoricini per votare le tue grafiche preferite! Ogni voto conta! 💫
+          </p>
+        </div>
+        
         <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
           {contestEntries.map((entry, index) => (
             <div key={entry.id} 
-                 className={`bg-white rounded-2xl shadow-lg hover:shadow-xl transition-all duration-500 transform hover:-translate-y-1 animate-fade-in-up`}
+                 className={`bg-white rounded-2xl shadow-lg hover:shadow-2xl transition-all duration-500 transform hover:-translate-y-4 animate-bounce-in hover:rotate-2 hover-glow`}
                  style={{ animationDelay: `${index * 150}ms` }}>
-              <div className="aspect-square overflow-hidden rounded-t-2xl">
-                <img src={entry.image} alt={entry.title} className="w-full h-full object-cover hover:scale-110 transition-transform duration-500" />
+              <div className="aspect-square overflow-hidden rounded-t-2xl relative">
+                <img src={entry.image} alt={entry.title} className="w-full h-full object-cover hover:scale-125 transition-transform duration-500" />
+                <div className="absolute top-2 right-2 bg-white/90 rounded-full px-3 py-1 animate-float">
+                  <span className="text-sm font-bold animate-heartbeat" style={{ color: siteConfig?.primary_color || '#3B82F6' }}>
+                    ⭐ {entry.votes}
+                  </span>
+                </div>
               </div>
               <div className="p-6">
-                <h3 className="text-xl font-bold mb-2">{entry.title}</h3>
-                <p className="text-gray-600 text-sm mb-3">{entry.description}</p>
-                <p className="text-sm font-medium mb-4"
+                <h3 className="text-xl font-bold mb-2 hover-wiggle">{entry.title}</h3>
+                <p className="text-gray-600 text-sm mb-3 hover:text-gray-800 transition-colors">{entry.description}</p>
+                <p className="text-sm font-medium mb-4 animate-fade-in-up"
                    style={{ color: siteConfig?.primary_color || '#3B82F6' }}>
-                  di {entry.author_name}
+                  🎨 di {entry.author_name}
                 </p>
                 <div className="flex items-center justify-between">
-                  <span className="text-lg font-bold">{entry.votes} voti</span>
+                  <span className="text-lg font-bold animate-wiggle">❤️ {entry.votes} voti</span>
                   <button 
                     onClick={() => voteEntry(entry.id)}
-                    className="px-6 py-2 rounded-full text-white font-medium transform hover:scale-105 transition-all duration-300"
+                    className="px-6 py-2 rounded-full text-white font-medium transform hover:scale-110 transition-all duration-300 hover-heartbeat animate-glow hover:rotate-12"
                     style={{ backgroundColor: siteConfig?.secondary_color || '#0EA5E9' }}>
-                    Vota ❤️
+                    Vota ❤️✨
                   </button>
                 </div>
               </div>
             </div>
           ))}
         </div>
+        
+        {contestEntries.length === 0 && (
+          <div className="text-center py-16">
+            <div className="text-6xl mb-4 animate-wiggle">🎨</div>
+            <h3 className="text-2xl font-bold text-gray-500 mb-2 animate-fade-in-up">Nessuna grafica ancora!</h3>
+            <p className="text-gray-400 animate-bounce-in animation-delay-300">
+              Sii il primo a caricare la tua creazione! 🚀
+            </p>
+          </div>
+        )}
       </div>
     </section>
   );
