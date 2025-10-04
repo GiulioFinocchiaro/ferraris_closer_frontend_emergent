@@ -597,18 +597,18 @@ const Footer = ({ siteConfig }) => {
     <footer className="py-12 text-white"
             style={{ backgroundColor: siteConfig?.primary_color || '#3B82F6' }}>
       <div className="container mx-auto px-4 text-center">
-        <div className="flex items-center justify-center space-x-3 mb-6">
-          <div className="w-12 h-12 rounded-full bg-white flex items-center justify-center text-xl font-bold"
+        <div className="flex items-center justify-center space-x-3 mb-6 animate-bounce-in">
+          <div className="w-12 h-12 rounded-full bg-white flex items-center justify-center text-xl font-bold animate-float hover-wiggle"
                style={{ color: siteConfig?.primary_color || '#3B82F6' }}>
             FC
           </div>
           <div className="text-left">
-            <h3 className="text-2xl font-bold">Ferraris Closer</h3>
-            <p className="text-sm opacity-90">Lista Elettorale Studentesca</p>
+            <h3 className="text-2xl font-bold animate-wiggle">Ferraris Closer</h3>
+            <p className="text-sm opacity-90 animate-fade-in-up animation-delay-300">Lista Elettorale Studentesca ⭐</p>
           </div>
         </div>
-        <p className="text-lg mb-4">Insieme per un futuro migliore</p>
-        <p className="opacity-75">© 2024 Ferraris Closer - Tutti i diritti riservati</p>
+        <p className="text-lg mb-4 animate-fade-in-up animation-delay-500">Insieme per un futuro migliore 🚀✨</p>
+        <p className="opacity-75 animate-fade-in-up animation-delay-800">© 2024 Ferraris Closer - Tutti i diritti riservati 💙</p>
       </div>
     </footer>
   );
