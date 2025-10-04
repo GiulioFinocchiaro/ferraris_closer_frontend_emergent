@@ -138,19 +138,19 @@ const CandidatesSection = ({ candidates, siteConfig }) => {
         <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
           {candidates.map((candidate, index) => (
             <div key={candidate.id} 
-                 className={`bg-white rounded-2xl shadow-lg hover:shadow-2xl transition-all duration-500 transform hover:-translate-y-2 animate-fade-in-up`}
+                 className={`bg-white rounded-2xl shadow-lg hover:shadow-2xl transition-all duration-500 transform hover:-translate-y-4 animate-bounce-in hover-glow hover:rotate-1`}
                  style={{ animationDelay: `${index * 200}ms` }}>
               <div className="p-6">
-                <div className="w-24 h-24 mx-auto mb-4 rounded-full overflow-hidden border-4 shadow-lg"
+                <div className="w-24 h-24 mx-auto mb-4 rounded-full overflow-hidden border-4 shadow-lg animate-float hover-wiggle"
                      style={{ borderColor: siteConfig?.secondary_color || '#0EA5E9' }}>
-                  <img src={candidate.photo} alt={candidate.name} className="w-full h-full object-cover" />
+                  <img src={candidate.photo} alt={candidate.name} className="w-full h-full object-cover hover:scale-110 transition-transform duration-300" />
                 </div>
-                <h3 className="text-xl font-bold text-center mb-2">{candidate.name}</h3>
-                <p className="text-center text-sm font-medium mb-4"
+                <h3 className="text-xl font-bold text-center mb-2 hover-shake">{candidate.name}</h3>
+                <p className="text-center text-sm font-medium mb-4 animate-wiggle animation-delay-500"
                    style={{ color: siteConfig?.primary_color || '#3B82F6' }}>
-                  {candidate.class_name}
+                  🎓 {candidate.class_name}
                 </p>
-                <p className="text-gray-600 text-center text-sm leading-relaxed">
+                <p className="text-gray-600 text-center text-sm leading-relaxed hover:text-gray-800 transition-colors">
                   {candidate.description}
                 </p>
               </div>
