@@ -275,14 +275,17 @@ const ContestSection = ({ siteConfig }) => {
               style={{ color: siteConfig?.primary_color || '#3B82F6' }}>
             Contest Grafiche Merch
           </h2>
-          <p className="text-xl text-gray-600 max-w-2xl mx-auto mb-8">
-            Partecipa al contest per creare le grafiche del merchandise scolastico. Vota le tue preferite!
+          <p className="text-xl text-gray-600 max-w-2xl mx-auto mb-8 animate-fade-in-up animation-delay-300">
+            🎨 Partecipa al contest per creare le grafiche del merchandise scolastico! <br/>
+            <span className="text-lg font-medium animate-wiggle inline-block" style={{ color: siteConfig?.primary_color || '#3B82F6' }}>
+              ⭐ Vota le grafiche già pubblicate dagli altri studenti! ⭐
+            </span>
           </p>
           <button 
             onClick={() => setShowUploadForm(!showUploadForm)}
-            className="px-8 py-4 rounded-full text-white font-semibold transform hover:scale-105 transition-all duration-300 shadow-lg"
+            className="px-8 py-4 rounded-full text-white font-semibold transform hover:scale-110 transition-all duration-300 shadow-lg hover:shadow-2xl animate-bounce-in animation-delay-600 hover-heartbeat animate-glow"
             style={{ backgroundColor: siteConfig?.primary_color || '#3B82F6' }}>
-            {showUploadForm ? 'Annulla' : 'Carica la tua Grafica'}
+            {showUploadForm ? '❌ Annulla' : '🎨 Carica la tua Grafica'}
           </button>
         </div>
 
