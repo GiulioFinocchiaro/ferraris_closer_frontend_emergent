@@ -192,12 +192,25 @@ const ProgramSection = ({ program, siteConfig }) => {
       <div className="container mx-auto px-4">
         <div className="text-center mb-16">
           <h2 className="text-4xl md:text-5xl font-bold mb-6"
-              style={{ color: siteConfig?.primary_color || '#3B82F6' }}>
+              style={{ 
+                background: `linear-gradient(45deg, ${siteConfig?.secondary_color || '#FCD34D'}, ${siteConfig?.primary_color || '#3B82F6'})`,
+                WebkitBackgroundClip: 'text',
+                WebkitTextFillColor: 'transparent',
+                backgroundClip: 'text'
+              }}>
             Il Nostro Programma
           </h2>
           <p className="text-xl text-gray-600 max-w-2xl mx-auto">
             Le nostre proposte concrete per migliorare la scuola e la vita degli studenti
           </p>
+          <div className="mt-4 flex justify-center space-x-2">
+            <div className="w-8 h-1 rounded-full animate-wiggle"
+                 style={{ backgroundColor: siteConfig?.secondary_color || '#FCD34D' }}></div>
+            <div className="w-12 h-1 rounded-full animate-wiggle animation-delay-200"
+                 style={{ backgroundColor: siteConfig?.primary_color || '#3B82F6' }}></div>
+            <div className="w-8 h-1 rounded-full animate-wiggle animation-delay-400"
+                 style={{ backgroundColor: siteConfig?.secondary_color || '#FCD34D' }}></div>
+          </div>
         </div>
 
         <div className="grid grid-cols-1 lg:grid-cols-2 gap-8">
