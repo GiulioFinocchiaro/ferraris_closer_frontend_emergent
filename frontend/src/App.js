@@ -11,21 +11,21 @@ const Navigation = ({ siteConfig }) => {
   const [isMenuOpen, setIsMenuOpen] = useState(false);
 
   return (
-    <nav className="fixed top-0 w-full z-50 bg-white/90 backdrop-blur-md shadow-lg border-b-2" 
+    <nav className="fixed top-0 w-full z-50 bg-white/90 backdrop-blur-md shadow-lg border-b-2 animate-slide-in-left" 
          style={{ borderColor: siteConfig?.primary_color || '#3B82F6' }}>
       <div className="container mx-auto px-4">
         <div className="flex justify-between items-center h-16">
           {/* Logo */}
-          <div className="flex items-center space-x-3">
-            <div className="w-10 h-10 rounded-full flex items-center justify-center text-white font-bold animate-pulse"
+          <div className="flex items-center space-x-3 animate-bounce-in">
+            <div className="w-10 h-10 rounded-full flex items-center justify-center text-white font-bold animate-float hover-glow"
                  style={{ backgroundColor: siteConfig?.primary_color || '#3B82F6' }}>
               FC
             </div>
             <div>
-              <h1 className="text-xl font-bold" style={{ color: siteConfig?.primary_color || '#3B82F6' }}>
+              <h1 className="text-xl font-bold hover-wiggle" style={{ color: siteConfig?.primary_color || '#3B82F6' }}>
                 {siteConfig?.site_title || 'Ferraris Closer'}
               </h1>
-              <p className="text-xs text-gray-600 hidden sm:block">
+              <p className="text-xs text-gray-600 hidden sm:block animate-fade-in-up animation-delay-300">
                 {siteConfig?.site_subtitle || 'La nostra lista per il futuro'}
               </p>
             </div>
@@ -33,11 +33,11 @@ const Navigation = ({ siteConfig }) => {
 
           {/* Desktop Menu */}
           <div className="hidden md:flex items-center space-x-8">
-            <a href="#home" className="nav-link hover:scale-105 transition-transform">Home</a>
-            <a href="#candidati" className="nav-link hover:scale-105 transition-transform">Candidati</a>
-            <a href="#programma" className="nav-link hover:scale-105 transition-transform">Programma</a>
-            <a href="#contest" className="nav-link hover:scale-105 transition-transform">Contest</a>
-            <a href="#segnalazioni" className="nav-link hover:scale-105 transition-transform">Segnalazioni</a>
+            <a href="#home" className="nav-link hover:scale-105 transition-transform animate-fade-in-up animation-delay-100 hover-shake">Home</a>
+            <a href="#candidati" className="nav-link hover:scale-105 transition-transform animate-fade-in-up animation-delay-200 hover-shake">Candidati</a>
+            <a href="#programma" className="nav-link hover:scale-105 transition-transform animate-fade-in-up animation-delay-300 hover-shake">Programma</a>
+            <a href="#contest" className="nav-link hover:scale-105 transition-transform animate-fade-in-up animation-delay-400 hover-shake">Contest</a>
+            <a href="#segnalazioni" className="nav-link hover:scale-105 transition-transform animate-fade-in-up animation-delay-500 hover-shake">Segnalazioni</a>
           </div>
 
           {/* Mobile Menu Button */}
