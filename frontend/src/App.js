@@ -291,17 +291,27 @@ const ContestSection = ({ siteConfig }) => {
 
         {/* Upload Form */}
         {showUploadForm && (
-          <div className="max-w-2xl mx-auto mb-16 bg-white rounded-2xl shadow-lg p-8">
+          <div className="max-w-2xl mx-auto mb-16 bg-white rounded-2xl shadow-lg p-8 animate-bounce-in border-4 border-dashed hover-glow" 
+               style={{ borderColor: siteConfig?.primary_color || '#3B82F6' }}>
+            <div className="text-center mb-6">
+              <h3 className="text-2xl font-bold animate-wiggle" style={{ color: siteConfig?.primary_color || '#3B82F6' }}>
+                🎨 Carica la Tua Creazione!
+              </h3>
+              <p className="text-gray-600 mt-2 animate-fade-in-up">
+                Mostra la tua creatività e partecipa al contest! 🚀
+              </p>
+            </div>
             <form onSubmit={submitEntry} className="space-y-6">
-              <div>
-                <label className="block text-sm font-medium text-gray-700 mb-2">Titolo della Grafica</label>
+              <div className="animate-slide-in-left">
+                <label className="block text-sm font-medium text-gray-700 mb-2 hover-shake">🏷️ Titolo della Grafica</label>
                 <input 
                   type="text"
                   required
-                  className="w-full px-4 py-3 border border-gray-300 rounded-lg focus:ring-2 focus:border-transparent transition-all"
+                  className="w-full px-4 py-3 border border-gray-300 rounded-lg focus:ring-2 focus:border-transparent transition-all hover:shadow-lg"
                   style={{ '--tw-ring-color': siteConfig?.primary_color || '#3B82F6' }}
                   value={newEntry.title}
                   onChange={(e) => setNewEntry({ ...newEntry, title: e.target.value })}
+                  placeholder="Es: Logo Ferraris Closer 2024"
                 />
               </div>
               <div>
