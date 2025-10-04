@@ -31,7 +31,7 @@ api_router = APIRouter(prefix="/api")
 class SiteConfig(BaseModel):
     id: str = Field(default_factory=lambda: str(uuid.uuid4()))
     primary_color: str = "#3B82F6"  # Blue
-    secondary_color: str = "#0EA5E9"  # Light blue
+    secondary_color: str = "#FCD34D"  # Yellow
     site_title: str = "Ferraris Closer"
     site_subtitle: str = "La nostra lista per un futuro migliore"
     updated_at: datetime = Field(default_factory=lambda: datetime.now(timezone.utc))
