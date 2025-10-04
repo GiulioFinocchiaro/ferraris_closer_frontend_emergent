@@ -111,15 +111,19 @@ const HeroSection = ({ siteConfig }) => {
           </p>
           <div className="flex flex-col sm:flex-row gap-4 justify-center animate-bounce-in animation-delay-1200">
             <a href="#candidati" 
-               className="px-8 py-4 rounded-full text-white font-semibold transform hover:scale-110 transition-all duration-300 shadow-lg hover:shadow-2xl hover-heartbeat animate-glow"
-               style={{ backgroundColor: siteConfig?.primary_color || '#3B82F6' }}>
+               className="px-8 py-4 rounded-full text-white font-semibold transform hover:scale-110 transition-all duration-300 shadow-lg hover:shadow-2xl hover-heartbeat animate-glow border-2"
+               style={{ 
+                 backgroundColor: siteConfig?.primary_color || '#3B82F6',
+                 borderColor: siteConfig?.secondary_color || '#FCD34D'
+               }}>
               🎓 Conosci i Candidati
             </a>
             <a href="#programma" 
-               className="px-8 py-4 border-2 rounded-full font-semibold transform hover:scale-110 transition-all duration-300 hover:shadow-2xl hover-wiggle"
+               className="px-8 py-4 border-2 rounded-full font-semibold transform hover:scale-110 transition-all duration-300 hover:shadow-2xl hover-wiggle text-white"
                style={{ 
-                 borderColor: siteConfig?.primary_color || '#3B82F6',
-                 color: siteConfig?.primary_color || '#3B82F6'
+                 backgroundColor: siteConfig?.secondary_color || '#FCD34D',
+                 borderColor: siteConfig?.secondary_color || '#FCD34D',
+                 color: '#1F2937'
                }}>
               📋 Il Nostro Programma
             </a>
