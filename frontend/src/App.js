@@ -85,9 +85,13 @@ const HeroSection = ({ siteConfig }) => {
 
       <div className="container mx-auto px-4 text-center">
         <div className="animate-bounce-in">
-          <h1 className="text-5xl md:text-7xl font-bold mb-6 bg-gradient-to-r bg-clip-text text-transparent animate-rainbow hover-glow"
+          <h1 className="text-5xl md:text-7xl font-bold mb-6 animate-rainbow hover-glow text-center"
               style={{ 
-                backgroundImage: `linear-gradient(135deg, ${siteConfig?.primary_color || '#3B82F6'}, ${siteConfig?.secondary_color || '#0EA5E9'})` 
+                background: `linear-gradient(135deg, ${siteConfig?.primary_color || '#3B82F6'}, ${siteConfig?.secondary_color || '#FCD34D'})`,
+                WebkitBackgroundClip: 'text',
+                WebkitTextFillColor: 'transparent',
+                backgroundClip: 'text',
+                textShadow: '0 0 30px rgba(59, 130, 246, 0.3)'
               }}>
             FERRARIS CLOSER
           </h1>
