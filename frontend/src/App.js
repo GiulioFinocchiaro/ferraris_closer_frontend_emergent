@@ -180,16 +180,16 @@ const ProgramSection = ({ program, siteConfig }) => {
         <div className="grid grid-cols-1 lg:grid-cols-2 gap-8">
           {program.map((section, index) => (
             <div key={section.id} 
-                 className={`bg-white rounded-2xl shadow-lg hover:shadow-xl transition-all duration-500 p-8 border-l-4 animate-fade-in-up`}
+                 className={`bg-white rounded-2xl shadow-lg hover:shadow-2xl transition-all duration-500 p-8 border-l-4 animate-slide-in-${index % 2 === 0 ? 'left' : 'right'} hover:-translate-y-2 hover:rotate-1 hover-glow`}
                  style={{ 
                    borderColor: siteConfig?.primary_color || '#3B82F6',
                    animationDelay: `${index * 300}ms`
                  }}>
-              <h3 className="text-2xl font-bold mb-4"
+              <h3 className="text-2xl font-bold mb-4 hover-wiggle animate-float"
                   style={{ color: siteConfig?.primary_color || '#3B82F6' }}>
-                {section.title}
+                {getEmojiForSection(section.title)} {section.title}
               </h3>
-              <p className="text-gray-700 leading-relaxed">
+              <p className="text-gray-700 leading-relaxed hover:text-gray-800 transition-colors">
                 {section.content}
               </p>
             </div>
