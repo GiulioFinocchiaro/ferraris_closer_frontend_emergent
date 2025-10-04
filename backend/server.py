@@ -198,7 +198,10 @@ async def initialize_sample_data():
     await db.contest_entries.delete_many({})
     
     # Create site config
-    config = SiteConfig()
+    config = SiteConfig(
+        primary_color="#3B82F6",  # Azzurro
+        secondary_color="#FCD34D"  # Giallo
+    )
     await db.site_config.insert_one(config.dict())
     
     # Create sample candidates
