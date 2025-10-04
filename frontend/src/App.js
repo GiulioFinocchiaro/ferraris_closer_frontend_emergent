@@ -500,9 +500,9 @@ const ReportsSection = ({ siteConfig }) => {
 
           <button 
             onClick={() => setShowReportForm(!showReportForm)}
-            className="px-8 py-4 rounded-full text-white font-semibold transform hover:scale-105 transition-all duration-300 shadow-lg"
+            className="px-8 py-4 rounded-full text-white font-semibold transform hover:scale-110 transition-all duration-300 shadow-lg hover:shadow-2xl animate-bounce-in animation-delay-800 hover-heartbeat animate-glow"
             style={{ backgroundColor: siteConfig?.primary_color || '#3B82F6' }}>
-            {showReportForm ? 'Annulla' : 'Fai una Segnalazione'}
+            {showReportForm ? '❌ Annulla' : '🚨 Fai una Segnalazione'}
           </button>
         </div>
 
